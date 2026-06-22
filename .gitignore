@@ -1,0 +1,46 @@
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*~
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Logs
+slurm-*.out
+*.log
+*.err
+nohup.out
+
+# Compiled objects / binaries
+*.o
+*.out
+*.exe
+*.so
+*.a
+*.dylib
+*.dll
+*.pyc
+imag_gpu*
+**/imag_gpu_exec*
+
+# Simulation outputs and generated tables
+groundState_*.dat
+Integrated_Ground_*.dat
+EnergyChemPot_*.dat
+derived_quantities_*.txt
+data/
+output/
+outputs/
+results/
+
+# Numerical data
+*.npy
+*.npz
+*.h5
+*.hdf5
+*.mat
